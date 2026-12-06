@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="WeEconomic delivers independent coverage of global markets, business, trade and the world economy.">
+<meta name="theme-color" content="#071b33">
+<title>WeEconomic | World Economy & Markets</title>
+<style>
+:root{--navy:#071b33;--navy2:#102b4b;--ink:#172334;--muted:#667487;--line:#dce3eb;--paper:#f4f6f8;--gold:#e5b34b;--red:#c83d42;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 20px}
+.topline{background:#041326;color:#cbd5e1;font-size:12px}.topline .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px}
+.masthead{background:var(--navy);color:white}.brandrow{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.brand{font-weight:900;font-size:34px;letter-spacing:-1.5px}.brand span{color:var(--gold)}.tagline{color:#b9c6d5;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.nav{display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid #29415b;padding:12px 0;font-size:13px;font-weight:bold;text-transform:uppercase}.nav a:hover{color:var(--gold)}
+.ticker{background:#fff;border-bottom:1px solid var(--line);font-size:12px}.ticker .wrap{display:flex;gap:24px;overflow:auto;white-space:nowrap;padding-top:10px;padding-bottom:10px}.up{color:#17834a}.down{color:#bf343c}
+.breaking{background:#fff;border-bottom:1px solid var(--line)}.breaking .wrap{display:flex;gap:12px;align-items:center;padding-top:10px;padding-bottom:10px;font-size:13px}.breaking strong{background:var(--red);color:white;padding:4px 8px;font-size:11px;letter-spacing:.5px}
+main{padding:26px 0 50px}.section-label{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;color:#315575;border-bottom:2px solid var(--navy);padding-bottom:8px;margin-bottom:15px}
+.leadgrid{display:grid;grid-template-columns:1.65fr 1fr;gap:22px}.lead{background:white;border:1px solid var(--line)}.leadimg{min-height:300px;background:linear-gradient(125deg,#0b2542,#235579 55%,#d2a24a);display:flex;align-items:end;padding:25px;color:white;position:relative;overflow:hidden}.leadimg:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.72),transparent 70%)}.leadimg>*{position:relative}.leadimg .eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:#f1cb75;font-weight:bold}.leadimg h1{font-size:36px;line-height:1.12;max-width:680px;margin:9px 0}.leadbody{padding:16px 20px;color:var(--muted);font-size:14px}.sidecards{display:grid;gap:12px}.story{background:#fff;border:1px solid var(--line);padding:16px}.kicker{font-size:10px;text-transform:uppercase;letter-spacing:1.3px;color:#9a6c16;font-weight:800}.story h3{font-size:18px;line-height:1.25;margin:7px 0}.meta{font-size:11px;color:var(--muted)}
+.adslot{margin:22px 0;background:#edf1f5;border:1px dashed #aeb9c7;color:#718095;text-align:center;padding:18px;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.columns{display:grid;grid-template-columns:2fr 1fr;gap:24px;margin-top:28px}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.card{background:#fff;border:1px solid var(--line)}.thumb{height:130px;background:linear-gradient(135deg,#193a5c,#7291a7);}.thumb.gold{background:linear-gradient(135deg,#6b4b19,#e1bd69)}.thumb.green{background:linear-gradient(135deg,#174e49,#7fb0a0)}.cardbody{padding:14px}.card h3{font-size:17px;line-height:1.25;margin:6px 0}.card p{font-size:13px;color:var(--muted);margin:6px 0 0}
+.sidebarbox{background:white;border:1px solid var(--line);padding:16px;margin-bottom:15px}.sidebarbox h3{margin:0 0 12px;font-size:15px}.marketrow{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #edf0f3;font-size:13px}.marketrow:last-child{border:0}
+footer{background:#06172b;color:#c4d0de;padding:32px 0}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}.footbrand{font-size:25px;font-weight:900;color:white}.footlinks{display:grid;gap:8px;font-size:13px}.copyright{border-top:1px solid #29415b;margin-top:24px;padding-top:16px;font-size:11px;color:#93a4b8}
+@media(max-width:760px){.brandrow{align-items:flex-start;flex-direction:column;gap:5px}.brand{font-size:29px}.nav{gap:15px;font-size:11px}.leadgrid,.columns{grid-template-columns:1fr}.leadimg{min-height:260px}.leadimg h1{font-size:29px}.cards{grid-template-columns:1fr 1fr}.footgrid{grid-template-columns:1fr}.topline .wrap{font-size:10px}}
+@media(max-width:440px){.cards{grid-template-columns:1fr}.wrap{padding-left:14px;padding-right:14px}}
+</style>
+</head>
+<body>
+<div class="topline"><div class="wrap"><span>INDEPENDENT GLOBAL ECONOMIC COVERAGE</span><span id="today">WORLD ECONOMY • BUSINESS • MARKETS</span></div></div>
+<header class="masthead"><div class="wrap">
+  <div class="brandrow"><div><a class="brand" href="#">We<span>Economic</span></a><div class="tagline">Understand the forces shaping the world</div></div><div class="tagline">News • Analysis • Insight</div></div>
+  <nav class="nav"><a href="#top">Top News</a><a href="#markets">Markets</a><a href="#economy">Economy</a><a href="#business">Business</a><a href="#trade">Trade</a><a href="#about">About</a></nav>
+</div></header>
+<div class="ticker"><div class="wrap"><span><b>MARKET WATCH</b></span><span>US DOLLAR INDEX <b>—</b> <span class="up">Live data not connected</span></span><span>GOLD <b>—</b></span><span>BRENT CRUDE <b>—</b></span><span>EURO / USD <b>—</b></span><span>Use verified live data before publishing rates</span></div></div>
+<div class="breaking"><div class="wrap"><strong>EDITOR'S DESK</strong><span>Independent reporting on global economic developments. Replace this line with a verified breaking-news update.</span></div></div>
+<main class="wrap" id="top">
+  <div class="section-label">Top Stories</div>
+  <section class="leadgrid">
+    <article class="lead"><div class="leadimg"><div><div class="eyebrow">Global Economy • Featured Analysis</div><h1>What the latest economic signals mean for global markets</h1><div class="meta" style="color:#e3eaf1">WEECONOMIC EDITORIAL DESK · SAMPLE FEATURE</div></div></div><div class="leadbody">A featured story area for your most important original report. Replace this sample text with verified facts, context, source links and your own analysis.</div></article>
+    <div class="sidecards">
+      <article class="story"><div class="kicker">Markets</div><h3>Investors weigh inflation, interest rates and growth outlook</h3><div class="meta">Sample headline · Update before publishing</div></article>
+      <article class="story"><div class="kicker">Business</div><h3>Companies reassess costs as global demand shifts</h3><div class="meta">Sample headline · Update before publishing</div></article>
+      <article class="story"><div class="kicker">Trade</div><h3>Trade policy remains a key factor for global supply chains</h3><div class="meta">Sample headline · Update before publishing</div></article>
+    </div>
+  </section>
+  <div class="adslot">Advertisement placement — use only after approval by your ad network</div>
+  <section class="columns">
+    <div>
+      <div class="section-label" id="economy">Economy & Business</div>
+      <div class="cards">
+        <article class="card"><div class="thumb"></div><div class="cardbody"><div class="kicker">World Economy</div><h3>Economic growth outlook: the indicators to watch</h3><p>Explain the data, what changed and why readers should care. Add links to primary sources.</p></div></article>
+        <article class="card"><div class="thumb gold"></div><div class="cardbody"><div class="kicker">Finance</div><h3>Central banks and the direction of borrowing costs</h3><p>Provide context, avoid unsupported forecasts and clearly identify analysis.</p></div></article>
+        <article class="card"><div class="thumb green"></div><div class="cardbody"><div class="kicker">Trade</div><h3>Global trade flows face a changing business landscape</h3><p>Use original reporting and cite reliable sources for every key claim.</p></div></article>
+        <article class="card"><div class="thumb"></div><div class="cardbody"><div class="kicker">Markets</div><h3>How investors interpret major market movements</h3><p>Do not publish delayed or illustrative figures as live market prices.</p></div></article>
+      </div>
+    </div>
+    <aside>
+      <div class="sidebarbox" id="markets"><h3>Market Snapshot</h3><div class="marketrow"><span>US Dollar Index</span><b>—</b></div><div class="marketrow"><span>Gold</span><b>—</b></div><div class="marketrow"><span>Brent Crude</span><b>—</b></div><div class="marketrow"><span>EUR / USD</span><b>—</b></div><p class="meta">No live feed connected. Add a licensed, reliable data provider before showing live rates.</p></div>
+      <div class="sidebarbox" id="trade"><h3>About WeEconomic</h3><p style="font-size:13px;color:#667487">WeEconomic aims to explain global economic developments, markets, trade and business with clear reporting and useful context.</p><a href="#about" style="font-size:12px;font-weight:bold;color:#315575">READ OUR MISSION →</a></div>
+      <div class="adslot">Ad space</div>
+    </aside>
+  </section>
+  <section class="sidebarbox" id="about" style="margin-top:24px"><h3>Editorial standards</h3><p style="font-size:13px;color:#667487;margin-bottom:0">Publish original, fact-checked articles. Attribute information to credible sources, distinguish news from opinion, correct errors transparently and disclose any conflicts of interest. This demo contains sample headlines and is not a live news feed.</p></section>
+</main>
+<footer><div class="wrap"><div class="footgrid"><div><div class="footbrand">WeEconomic</div><p style="font-size:13px;max-width:420px">Independent perspectives on the global economy, business, finance and trade.</p></div><div class="footlinks"><b>EXPLORE</b><a href="#economy">Economy</a><a href="#markets">Markets</a><a href="#business">Business</a><a href="#trade">Trade</a></div><div class="footlinks"><b>INFORMATION</b><a href="#about">About Us</a><a href="mailto:editor@weeconomic.example">Contact (replace email)</a><a href="#about">Editorial Policy</a><a href="#about">Privacy Policy (add full policy)</a></div></div><div class="copyright">© <span id="year"></span> WeEconomic. All rights reserved. Demo template — replace sample content and contact details before launch.</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('today').textContent=new Date().toLocaleDateString(undefined,{weekday:'short',year:'numeric',month:'short',day:'numeric'});
+</script>
+</body></html>
